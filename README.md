@@ -28,31 +28,6 @@ const hans = {
 
 ---
 
-## Чем занимаюсь
-
-| Направление | Что делаю |
-|---|---|
-| **Telegram-боты** | Модерация, уведомления и интеграции на Python, Node.js и C# |
-| **Веб** | React, Next.js, Tailwind CSS; API на Node.js с Prisma, SQLite и PostgreSQL |
-| **Десктоп и сервисы** | WPF- и Electron-приложения, Windows-сервисы и gRPC на C# / .NET 8 |
-| **Android** | Kotlin, Jetpack Compose |
-| **Minecraft** | Плагины для Paper и Purpur на Java с unit-тестами, моды на Fabric |
-| **Автоматизация** | Парсинг и автоматизация браузера на Puppeteer и Playwright, обработка Excel на Python |
-| **Инфраструктура** | Docker, Nginx, PM2 и systemd, Cloudflare Tunnel, PowerShell и Bash |
-
----
-
-## Проекты
-
-| Проект | Описание | Стек |
-|---|---|---|
-| [TelegramAntiRaidBot](https://github.com/Mihrauder/TelegramAntiRaidBot) | Антирейд-бот для Telegram: ловит массовые входы, банит подозрительных участников, гибкие настройки и статистика | Python · python-telegram-bot |
-| 🔒 Модерационный портал | Веб-панель модерации с уведомлениями в Telegram | Next.js · React · Prisma |
-| 🔒 Сервис заказов | Сайт и API веб-сервиса заказов | Next.js · TypeScript · Tailwind CSS |
-| 🔒 Клиент-серверная система управления | Сервер на ASP.NET Core, служба и WPF-клиент для ПК, Android-приложение | .NET 8 · gRPC · PostgreSQL · WPF · Kotlin |
-
----
-
 ## Стек
 
 <div align="center">
@@ -145,4 +120,4 @@ const hans = {
 
 </div>
 
-<!-- TEAM_001: карточка статистики без include_all_commits и count_private (с ними ошибка); трофеи и график активности убраны — сервисы отвечают 402; разделы «Чем занимаюсь» и «Проекты» собраны по реальным проектам; бейджи стека ссылаются на официальные репозитории и сайты -->
+<!-- TEAM_001: карточка статистики без include_all_commits и count_private (с ними ошибка); трофеи и график активности убраны — сервисы отвечают 402; бейджи стека ссылаются на официальные репозитории и сайты -->
